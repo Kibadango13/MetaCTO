@@ -1,0 +1,26 @@
+name: Docker Build
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/**"
+      - "frontend/**"
+      - "docker-compose.yml"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Build backend image
+        run: docker build -t featurevote-backend ./backend
+
+      - name: Build frontend image
+        run: docker build -t featurevote-frontend ./frontend
+
+      - name: Verify images
+        run: docker images | grep featurevote

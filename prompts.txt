@@ -1,0 +1,25 @@
+2026-03-24T00:00:00Z - set up the CLAUDE.md with project ruels, make sure to log all promtps
+2026-03-24T00:01:00Z - ok lets plan out the whoel project. i want a feature voting system, fastapi backend with router service repository pattren, nextjs 14 fronend with redux tanstack query and MUI. need 80% test coverge minimum and husky precommit hooks
+2026-03-24T00:02:00Z - cool lets start scaffolding, git init, install all dependancies, set up the folder strucutre
+2026-03-25T08:00:00Z - ok lets start wiht the backend. use sqlalchemy async with aiosqlite, set up confg for jwt cors and databse. make it swapable to postgres later
+2026-03-25T08:20:00Z - now buld the core stuf, security modul with python-jose and bcrypt, auth dependancies for protcting routes, custom exeptions with trace ids, and pasword validation
+2026-03-25T09:00:00Z - create the user modle with roles USER and ADMIN, add granular permisions. then buld the full users modul and auth modul with register login refrsh. use pydantic v2
+2026-03-25T09:45:00Z - create featuer model with categoies and statuses, also vote model and attachmnt model. then buld the whole fetures module, all CRUD plus filtring sorting pagination votng and stats endpont
+2026-03-25T10:50:00Z - add file atachments upload and downlod for features
+2026-03-25T11:10:00Z - create coments module with nested repleis using parent_id, pagintaed list and create endponts
+2026-03-25T11:40:00Z - add websockt for realtime updtes, brodcast when features created votes happn comments added
+2026-03-25T12:00:00Z - add rate limting with slowapi. also wire everthing up in main.py with cors traceid midleware and helth check
+2026-03-25T12:30:00Z - write tests for all backnd implementations. use pytest asyncio with in memry sqlite. need auth tests featre tests vote tests coment tests user tests permision tests and validtor tests
+2026-03-25T14:00:00Z - now the fronend. init nextjs 14 with typscript and tailwind. set up redux with user slice and slidng pane slice. configure all provders with tanstack query MUI theme and toasts
+2026-03-25T14:30:00Z - build axios api utilty with jwt intercptor and auto refrsh on 401. use crypto-js to encryt tokens in cookies. add helpr functions and constans
+2026-03-25T14:51:47-05:00 - ok start the projct, run both backend and fronted servers
+2026-03-25T15:00:00Z - build all the servces and tanstack qurey hooks, auth servce, feature servce, vote servce with optimistc updates, coment service
+2026-03-25T15:40:00Z - build all the compnents. use MUI componets for feature card, vote buton, status badge, categry tag, coment section with threds. build form compnents with formik, add a tiptap rich text editr. also the admin stuf like delete modal slidng drawer page headr
+2026-03-25T17:00:00Z - build all the pags. public layut with login and registr split view. admin layot with navbar. main featurs page with two colum master detil, search filtrs sorting tabs pagnation. feature form with yup validtion and file atachments. feature detial view
+2026-03-25T18:15:00Z - implment websockt hook with auto reconect and toast notifcations. also user info hook to sync with redx
+2026-03-25T18:40:00Z - configre MUI theme indgo pink palete and add dompurfy for sanitzing html
+2026-03-25T18:50:00Z - write tests for all fronend implementations. jest with react testng library, test compnents redux slics and utiliteis
+2026-03-25T19:30:00Z - set up husky lint-stagd to run eslint pretier typecheck and tests on precomit
+2026-03-25T19:45:00Z - create dockerfils for both, docker compos with postgres, dev compos with hot relod
+2026-03-25T20:20:00Z - create github actons CI workflow for tests lintng and securty audits. also docker buld workflow
+2026-03-25T20:45:00Z - add .env.exampl, update gitignre, write the readm2026-03-25T16:26:40-05:00 - User asked to add 'iss' (issuer) claim to JWT tokens. Added JWT_ISSUER to create_access_token, create_refresh_token, and validated in decode_token.

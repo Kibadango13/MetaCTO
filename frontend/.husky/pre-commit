@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+cd frontend
+npx lint-staged
+npx tsc --noEmit
+npx jest --passWithNoTests
